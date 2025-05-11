@@ -1,6 +1,6 @@
 # Technologies & Selection Motivation
-
-****This section details the core technologies chosen for the project, the rationale behind each selection, and their application scenarios.****
+---
+This section details the core technologies chosen for the project, the rationale behind each selection, and their application scenarios.
 ---
 ## 1. Backend Framework: Node.js + Express
 - **Asynchronous, Non-Blocking I/O**  

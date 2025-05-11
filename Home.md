@@ -22,9 +22,9 @@ For more details, see [Project Organization](Project-Organization)
 
 # Documentation
 ## Documentation of the architecture
-For more details, see[](Architecture)
+For more details, see[Architecture](Architecture)
 ## Usage of technologies and their motivation 
-For more details, see [](Technologies)
+For more details, see [Technologies](Technologies)
 
 ## Documentation for the API
 Our API documentation is generated using Swagger UI, a widely-used tool for RESTful API visualization and testing. The documentation is based on OpenAPI 3.0 specification, which we maintain in our backend codebase through annotations or YAML/JSON files.

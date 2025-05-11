@@ -1,11 +1,6 @@
 Welcome to the ASE-Project-WeGotThis wiki!
 
 
-# Source code
-
-# Repository
-https://github.com/hafizsheetab/ASE-Project-WeGotThis
-
 # Report of the current state 
 
 The current state of the website demonstrates that all essential core features are available and functioning properly. Users can authenticate, browse a homepage with various offers, create new offers, and send requests in response to existing ones. Additionally, they have the ability to complete their profile information, view other users along with their ratings and listings, and communicate through email. 
@@ -26,9 +21,10 @@ Further bugs, design choices and logic need to be reevaluated.
 For more details, see [Project Organization](Project-Organization)
 
 # Documentation
-## Documentation of the whole overview
-
-## Documentation of microservices
+## Documentation of the architecture
+For more details, see[](Architecture)
+## Usage of technologies and their motivation 
+For more details, see [](Technologies)
 
 ## Documentation for the API
 Our API documentation is generated using Swagger UI, a widely-used tool for RESTful API visualization and testing. The documentation is based on OpenAPI 3.0 specification, which we maintain in our backend codebase through annotations or YAML/JSON files.
@@ -39,13 +35,10 @@ For more details, see [API](API)
 
 # How to run it
 - We containerized our code using docker to ensure a seamlessly start 
-
-  **# Instruction** 
-
-  1. `bash build.sh` 
-
-  2.`docker compose up` 
-
+**Instruction** 
+1. `bash build.sh` 
+2. `docker compose up` 
+- Enter localhost:5173, and the website should be visible
 
 
 # Testing and Continuous Integration

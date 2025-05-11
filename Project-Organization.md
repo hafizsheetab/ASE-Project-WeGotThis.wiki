@@ -1,6 +1,11 @@
 # how we scheduled the tasks
 ## Scrum boards
-![]
+![scrum board 1](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard1.jpg)
+!![scrum board 2](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard2.jpg)
+![scrum board 3](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard3.jpg)
+![scrum board 4](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard4.jpg)
+![scrum board 5](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard5.jpg)
+
 ## Timeline
 We attempted to adopt an Agile methodology to manage our work tasks. However, the sprint planning was overly rigid, which led us to shorten some work packages and exclude certain features. Additionally, we did not utilize burndown charts to track progress, and instead only reviewed completed and pending tasks at the end of each week. The process was not consistently followed, partly due to communication challenges. Coordination between frontend and backend development also proved difficult, often resulting in each side working independently based on their own priorities rather than integrating effectively. Below is a timeline outlining the development process. 
 

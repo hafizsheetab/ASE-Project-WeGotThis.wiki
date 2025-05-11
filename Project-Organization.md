@@ -1,9 +1,14 @@
 # how we scheduled the tasks
 ## Scrum boards
+### Sprint1
 ![scrum board 1](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard1.jpg)
+### Sprint2
 !![scrum board 2](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard2.jpg)
+### Sprint3
 ![scrum board 3](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard3.jpg)
+### Sprint4
 ![scrum board 4](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard4.jpg)
+### Sprint5
 ![scrum board 5](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/scrumBoard/scrumBoard5.jpg)
 
 ## Timeline

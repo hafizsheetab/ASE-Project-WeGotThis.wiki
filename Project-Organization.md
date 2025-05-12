@@ -31,6 +31,8 @@ We attempted to adopt an Agile methodology to manage our work tasks. However, th
 We use a Feature Branch Workflow(GitHub Flow) centered on a single mainline branch:
 - Single Integration Branch: `master` always stay in a deployable state
 - Short-lived Branches: Every feature, bugfix or test is developed on its own branch and merged back into master when complete.
+See the diagram below for the detailed branch history
+![git branch graph](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/branchGraph/gitBranch.png)
 
 # Usage of Pull request
 Pull requests were used to introduce new features into the main branch. Each pull request was reviewed by a team member—typically Hafiz, our technical lead. This process aimed to keep feature development concise and manageable, ensuring that all team members stayed up to date with the latest changes in their respective working branches. 

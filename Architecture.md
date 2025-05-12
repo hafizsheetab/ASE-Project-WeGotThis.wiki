@@ -10,7 +10,13 @@ A single Express/Node.js service exposing grouped routes for three modules—Aut
 Each module is organized under `api/`, `controllers/`, `swagger/`, `validation/`, and uses shared `middlewares/` for logging, error handling, and auth checks.
 
 ## Backend Architecture
-![Architecture 1](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/architecture/Backend.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/architecture/Backend.png"/>
+</p>
+
 
 ## Frontend Architecture
-![Architecture 2](https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/architecture/Frontend.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/docs/architecture/Frontend.png"/>
+</p>
+

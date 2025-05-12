@@ -59,4 +59,4 @@ We use end-to-end (E2E) tests to verify the overall functionality of our APIs an
 See the detailed test report at 
 (http://htmlpreview.github.io/?https://raw.githubusercontent.com/hafizsheetab/ASE-Project-WeGotThis/master/backend/mochawesome-report/mochawesome.html)
 ## Continuous Integration and Deployment 
-For more details, see [Continuous Integration & Deployment](CI CD)
+For more details, see [Continuous Integration & Deployment](CI/CD)

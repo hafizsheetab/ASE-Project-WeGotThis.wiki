@@ -14,7 +14,9 @@ This section details the core technologies chosen for the project, the rationale
   - **Environment Consistency**: Identical images in dev, test, and prod eliminate “works on my machine” issues.  
   - **Resource Isolation**: Container boundaries keep dependencies and ports separate, preventing conflicts.  
 - **Docker Compose**  
-  - **Multi-Container Orchestration**: One command spins up backend, Redis, LocalStack, frontend, etc., streamlining setup and integration tests.  
+  - **Multi-Container Orchestration**: One command spins up backend, Redis, LocalStack, frontend, etc., streamlining setup and integration 
+tests.  
+  -  Planned to upload to Docker Hub in the future for easy distribution, version control, and deployment of containerized applications across different environments and teams.
 - **LocalStack**  
   - **AWS Service Emulation**: Locally mocks S3, DynamoDB, SQS, SNS, and more, allowing cloud-API development without internet access or costs.  
   - **CI/CD Friendly**: Quickly start and tear down AWS-like services in pipelines, ensuring parity between CI and local environments.

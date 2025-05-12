@@ -24,6 +24,7 @@ Each module is organized under `api/`, `controllers/`, `swagger/`, `validation/`
 * The controller sends the data back through the Route.
 * Format Response structures the output.
 * Response is returned to the client.
+
 This architecture leverages caching (Redis), NoSQL data storage (DynamoDB), and object storage (S3) for efficient request handling.
 
 ## Frontend Architecture
@@ -37,4 +38,5 @@ This architecture leverages caching (Redis), NoSQL data storage (DynamoDB), and 
 * Components are reusable UI building blocks used within Pages.
 * Services handle logic such as data fetching and communication with the Backend.
 * Components may also interact directly with Services for dynamic behavior.
+
 This structure promotes a clear separation of concerns and modularity in frontend development.
